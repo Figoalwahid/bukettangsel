@@ -2146,12 +2146,6 @@
     <span>✦</span> Promo Spesial Diskon 20% &middot; Request warna wrapping &amp; isi bebas &middot; Area COD Tangsel, BSD &amp; Pamulang
   </div>
 
-  <!-- Preview Mode Banner -->
-  <div class="preview-banner" id="preview-banner" role="status">
-    <span><strong>Mode Pratinjau</strong> &mdash; ganti <code>API_URL</code> di <code>index.html</code> dengan URL Google Apps Script produksi Anda untuk menarik data live.</span>
-    <button type="button" id="close-preview-banner" aria-label="Tutup pemberitahuan">Tutup</button>
-  </div>
-
   <!-- Sticky Header -->
   <header class="site-header">
     <div class="container header-inner">
@@ -2570,11 +2564,11 @@
     /* =====================================================================
        1. KONFIGURASI PRODUKSI
        ===================================================================== */
-    const API_URL = 'https://script.google.com/macros/s/GANTI_DENGAN_DEPLOYMENT_ID_ANDA/exec';
+    const API_URL = 'https://script.google.com/macros/s/AKfycbx7f7HKAf3oSxyuhD3FE7VNIvuN4mmaQ1Xp1q0MBgXkYSjhbDDN8fszbhri54QlfWE7/exec';
     const WA_NUMBER = '6288212276866';
     const STORE_NAME = 'Buket Tangsel';
     const CDN_BASE = 'https://cdn.jsdelivr.net/gh/Figoalwahid/bukettangsel/gambar/';
-    const IS_PREVIEW_MODE = API_URL.includes('GANTI_DENGAN_DEPLOYMENT_ID_ANDA');
+    const IS_PREVIEW_MODE = API_URL.includes('https://script.google.com/macros/s/AKfycbx7f7HKAf3oSxyuhD3FE7VNIvuN4mmaQ1Xp1q0MBgXkYSjhbDDN8fszbhri54QlfWE7/exec');
 
     const FALLBACK_BOUQUET_SVG = 'data:image/svg+xml;charset=UTF-8,' + encodeURIComponent(
       `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 500">
@@ -2750,7 +2744,7 @@
       }
 
       try {
-        const response = await fetch(API_URL);
+        const response = await fetch(https://script.google.com/macros/s/AKfycbx7f7HKAf3oSxyuhD3FE7VNIvuN4mmaQ1Xp1q0MBgXkYSjhbDDN8fszbhri54QlfWE7/exec);
         const res = await response.json();
         if (res.status === 'error') throw new Error(res.message || 'Database error');
         const rows = Array.isArray(res.data) ? res.data : [];
